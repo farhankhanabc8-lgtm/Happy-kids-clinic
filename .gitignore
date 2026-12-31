@@ -1,0 +1,8 @@
+node_modules/
+.next/
+out/
+.claude/
+.env*
+*.log
+next-env.d.ts
+AGENTS.md
